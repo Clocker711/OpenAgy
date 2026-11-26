@@ -1,0 +1,3 @@
+[submodule "antigravity-context-viewer"]
+	path = antigravity-context-viewer
+	url = https://github.com/elviscjn-cjn/antigravity-context-viewer.git

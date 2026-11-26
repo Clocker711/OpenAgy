@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.bak
+*.agybak
+*.vscodebak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
