@@ -1,4 +1,4 @@
-# Antigravity Launcher（补丁 + 汉化校验启动器）
+# OpenAgy（Antigravity 补丁 + 汉化校验启动器）
 
 一个轻量级的 **Antigravity 启动前校验与自动修补启动器**。在每次启动 Antigravity 客户端之前，自动检验本地是否已正确应用**地区/资格解锁补丁**与**简体中文汉化补丁**；若发现客户端自动更新导致补丁失效或配置被重置，自动按需修补并二次复检通过后再拉起主程序。
 
@@ -57,8 +57,8 @@
 ### 1. 克隆仓库（含 Submodule）
 
 ```bash
-git clone --recursive https://github.com/Clocker711/antigravity-launcher.git
-cd antigravity-launcher
+git clone --recursive https://github.com/Clocker711/OpenAgy.git
+cd OpenAgy
 ```
 
 > 如果克隆时忘记加 `--recursive`，可补执行：
@@ -118,7 +118,7 @@ python launcher.py --check-only
 ## 项目结构
 
 ```text
-antigravity-launcher/
+OpenAgy/
 ├── launcher.py                   # 主启动器 CLI 入口（双检 -> 修补 -> 复检 -> 启动）
 ├── inspector.py                  # 只读探测与补丁/汉化状态校验模块
 ├── repairer.py                   # 非交互式补丁应用与汉化修复模块
